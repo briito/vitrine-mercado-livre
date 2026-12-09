@@ -98,6 +98,66 @@ window.PRODUTOS = [
       'https://m.media-amazon.com/images/I/61ego1QWVnL._AC_UL960_FMwebp_QL65_.jpg'
     ],
     link: 'https://meli.la/2LfV2YH'
+  },
+  {
+    id: 'produto-007',
+    nome: 'Logitech Mouse Sem Fio M170 — Preto Cinza',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://www.syma.com.br/cdn/shop/files/mouse-logitech-wireless-m170-cinza2.jpg_9.jpg?v=1779367893&width=1200',
+    imagens: [
+      'https://www.syma.com.br/cdn/shop/files/mouse-logitech-wireless-m170-cinza2.jpg_9.jpg?v=1779367893&width=1200',
+      'https://dinka.com.br/wp-content/uploads/2023/11/15235122108_mouse-sem-fio-logitech-m170-com-pilha-inclusa-2.png',
+      'https://cdn.dooca.store/15/products/pzevyfp2pkqfepuayu3qakypibkyvtha0boojpg_640x640+fill_ffffff.jpg?v=1567432140&webp=0',
+      'https://http2.mlstatic.com/D_Q_NP_2X_751191-MLB47751314611_102021-V-mouse-sem-fio-preto-cinza-logitech-m170-blister.webp',
+      'https://cdn.2rscms.com.br/imgcache/2348/550x/uploads/2348/product/photo_611c6450c12db.jpg',
+      'https://patoloco.com.br/arquivos/produtos/imagens_adicionais/370b8ea77c201bc5dec547924ccfa12c95fb71ea.jpeg'
+    ],
+    link: 'https://meli.la/1GtbttY'
+  },
+  {
+    id: 'produto-008',
+    nome: 'SSD Kingston NV3 500GB M.2 2280 NVMe PCIe 4.0',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://www.linkplus.rs/images/products/big/211705.jpg',
+    imagens: [
+      'https://www.linkplus.rs/images/products/big/211705.jpg',
+      'https://m.media-amazon.com/images/I/31Lb7RQF9SL._SL500_.jpg',
+      'https://media.zid.store/thumbs/e4aadd21-62d3-4ecb-b286-5cfefed6d23c/27c4958c-e841-47db-b29c-a98a6d01fa56-thumbnail-500x500-70.jpg',
+      'https://warehousediscounts.net/posts/wp-content/uploads/2026/07/31hA5EjkzXL.jpg',
+      'https://static.macway.com/images/p/g/originalid_1987500/200/1987751/main/1987751_460df9e.jpg',
+      'https://gamer.com.uy/uploads/images/202604/img_x500_d2749566_1777461455.webp'
+    ],
+    link: 'https://meli.la/1UFdiE1'
+  },
+  {
+    id: 'produto-009',
+    nome: 'Lava e Seca Samsung WD11A Ecobubble Branca 11kg',
+    categoria: 'Casa e Cozinha',
+    imagem: 'https://dirogkf3gm8b7.cloudfront.net/production/products/480789/images/enhanced-media/15_0_bf219f2a-58a8-4d1e-a1aa-246b85bb4afc',
+    imagens: [
+      'https://dirogkf3gm8b7.cloudfront.net/production/products/480789/images/enhanced-media/15_0_bf219f2a-58a8-4d1e-a1aa-246b85bb4afc',
+      'https://images.tcdn.com.br/img/img_prod/777993/lava_e_seca_11kg_samsung_ecobubble_wd11a4453bw_branca_131380_3_cda57e8924a2c3cb19a3e88297f9f183.jpg',
+      'https://catalog.livelo.com.br/EXT%2FPRD72935%2FSKU66675%2FMEDIUM%2F496680%2FLava-e-Seca-Samsung-WD11A-3-em-1-Branca-com-Ecobubble-e-Lavagem-a-Seco-WD11A4453BW-%E2%80%93-11-kg-110V.jpg',
+      'https://http2.mlstatic.com/D_NQ_NP_738391-MLU78021570963_072024-O.webp',
+      'https://down-br.img.susercontent.com/file/sg-11134201-23020-i8icvw1ck0mvb9_tn',
+      'https://americanas.vtexassets.com/arquivos/ids/510438/7508613549_4_xlarge.jpg?v=638750830134430000'
+    ],
+    link: 'https://meli.la/2JkB9JZ'
+  },
+  {
+    id: 'produto-010',
+    nome: 'Purificador de Água Electrolux PE12G — Cinza',
+    categoria: 'Casa e Cozinha',
+    imagem: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/imgi_166_D_Q_NP_619844-MLA99938311049_112025-F-GW6SykuszIMlqloPaZLkTntqy2m7KX.jpeg',
+    imagens: [
+      'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/imgi_166_D_Q_NP_619844-MLA99938311049_112025-F-GW6SykuszIMlqloPaZLkTntqy2m7KX.jpeg',
+      'https://guiacasaequipada.com.br/wp-content/uploads/2021/05/1-purificador-de-agua-electrolux-PE12G.webp',
+      'https://imgs.pontofrio.com.br/1516916402/1xg.jpg?imwidth=500',
+      'https://http2.mlstatic.com/D_Q_NP_2X_628150-MLU70657589971_072023-V.webp',
+      'https://aroldosolar.com/wp-content/uploads/2026/07/purificador-de-agua-gelada-fria-e-natural-eletronico-placa-compacto-electrolux-pe12g-com-filtro-carvao-6-meses-ou-3000l-painel-touch-cinza-2-600x600.jpg',
+      'https://cdn.leroymerlin.com.br/products/purificador_de_agua_natural_gelada_pe12g_bivolt_electrolux_91710444_d34e_600x600.jpg'
+    ],
+    link: 'https://meli.la/12S8YAT'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
