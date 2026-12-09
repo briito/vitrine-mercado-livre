@@ -373,16 +373,93 @@ window.PRODUTOS = [
     id: 'produto-025',
     nome: 'Motosserra a Gasolina Toyama TCS58H 18 pol — Branca',
     categoria: 'Ferramentas',
-    imagem: 'https://catalog.livelo.com.br/WBC%2FPRD3748384%2FSKU4628465%2FLARGE%2F364205205%2FMotosserra--Gasolina-Toyama-Tcs58h-55cc-32hp--leo-Stihl.jpg',
+    imagem: 'https://cdn.awsli.com.br/1928/1928713/produto/112744528/motosserra-a-gasolina-profissional-toyama-a-qysl2m61mp.jpg',
     imagens: [
-      'https://catalog.livelo.com.br/WBC%2FPRD3748384%2FSKU4628465%2FLARGE%2F364205205%2FMotosserra--Gasolina-Toyama-Tcs58h-55cc-32hp--leo-Stihl.jpg',
+      'https://cdn.awsli.com.br/1928/1928713/produto/112744528/motosserra-a-gasolina-profissional-toyama-a-qysl2m61mp.jpg',
       'https://cdn.awsli.com.br/1928/1928713/produto/112744528/motosserra-a-gasolina-profissional-toyama-a-qysl2m61mp.jpg',
       'https://img.lojadomecanico.com.br/IMAGENS/33/738/152981/1763390264013.JPG',
       'https://img.lojadomecanico.com.br/IMAGENS/33/738/152981/1763390264375.JPG',
       'https://cdn.awsli.com.br/1928/1928713/produto/112744528/motosserra-a-gasolina-profissional-toyama-c-zb810gq9uy.jpg',
-      'https://images.shopping.inter.co/LpPjqLWXKA-hDGaKROpeA_q97_xh7lYssCUiHOLtCps/q:90/sh:0.5/dpr:2/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS81NjQ0MTUzNjg1MGY1Zjk5NTBjNzY3YjhjZGJlMGE2NC5wbmc'
+      'https://images.shopping.inter.co/LpPjqLWXKA-hDGaKROpeA_q97_xh7lYssCUiHOLtCps/q:90/sh:0.5/dpr:2/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS81NjQ0MTUzNjg1MGY1Zjk5NTBjNzY3YjhjZGJlMGE2NC5wbmc',
+      'https://baixoubonito.com.br/cdn/2026-02/TUxCMjYwNjc5NTM=.webp'
     ],
     link: 'https://meli.la/21sYQmb'
+  },
+  {
+    id: 'produto-026',
+    nome: 'Smartphone Samsung Galaxy A07 4G 128GB 4GB RAM — Verde',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://media.solotodo.com/media/products/2550471_picture_1758105995.jpg',
+    imagens: [
+      'https://media.solotodo.com/media/products/2550471_picture_1758105995.jpg',
+      'https://f.fcdn.app/imgs/901a23/www.bristol.com.py/brispy/56f2/original/catalogo/SAMA07128_BS3441490_3/480x480/celular-samsung-galaxy-a07-128gb-4gb-ram-4g-lte-verde.jpg',
+      'https://cdn.shoplightspeed.com/shops/645342/files/72018405/samsung-samsung-galaxy-a07-lte-4gb-128gb-green.jpg',
+      'https://www.prado.com.sv/media/catalog/product/c/e/celular-4g-samsung-galaxy-a07-verde-4gb-ram-128gb-199202_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700',
+      'https://cdn.kemik.gt/2025/11/16051-Samsung-1200x1200-1.jpg',
+      'https://m.compuworking.com.co/uploads/productos/big_8426.jpg'
+    ],
+    link: 'https://meli.la/2MFCcEw'
+  },
+  {
+    id: 'produto-027',
+    nome: 'Smartphone Motorola Moto G17 128GB 4G Câmera 50MP — Rosa',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://statics.avenida.com/avenida/products/photos/bd/00a/f9e845b00ab8e2c7054ebd3a4c07c88b_ml.',
+    imagens: [
+      'https://statics.avenida.com/avenida/products/photos/bd/00a/f9e845b00ab8e2c7054ebd3a4c07c88b_ml.',
+      'https://casadelaudio.com/media/catalog/product/1/5/156-mor-760_4_.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=400&width=400&canvas=400:400',
+      'https://americanas.vtexassets.com/arquivos/ids/37353089/MOTOG77_1200X1200PX_07.jpg?v=639095280189570000',
+      'https://americanas.vtexassets.com/arquivos/ids/37353091/MOTOG77_1200X1200PX_06.jpg?v=639095280189730000',
+      'https://americanas.vtexassets.com/arquivos/ids/37353090/MOTOG77_1200X1200PX_05.jpg?v=639095280189570000',
+      'https://api.compuusa.com.pe/uploads/products/8c393e7f-93da-4e59-a90c-f55cf5dd3d7c.png'
+    ],
+    link: 'https://meli.la/2BeT2eM'
+  },
+  {
+    id: 'produto-028',
+    nome: 'Fone Bluetooth 5.4 Sem Fio TWS Kaidi KD780 — Preto',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grxh0rccf19c/b/achapromo-files/o/achapromo/products/mercadolivre/D_Q_NP_2X_897386-MLB104467412096_012026-E.webp',
+    imagens: [
+      'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grxh0rccf19c/b/achapromo-files/o/achapromo/products/mercadolivre/D_Q_NP_2X_897386-MLB104467412096_012026-E.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_2X_996247-MLB105699937753_012026-F-fone-bluetooth-54-sem-fio-tws-kaidi-kd780-graves-potentes.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_622513-MLA108606644996_032026-F.jpg',
+      'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grxh0rccf19c/b/achapromo-files/o/achapromo/products/mercadolivre/D_Q_NP_2X_860614-MLA111362164900_052026-E.webp',
+      'https://product-hub-prd.madeiramadeira.com.br/564272889/images/3d35eb3c-ec05-41ac-ae0c-98cd362119246ba975c420ed220ccaedffcf15.jpg',
+      'https://acdn-us.mitiendanube.com/stores/002/961/715/products/1a850a567a1f199a396813b3b1bd3dff-395d5e0f2ecadf33f517477763623660-640-0.webp'
+    ],
+    link: 'https://meli.la/2neTYTp'
+  },
+  {
+    id: 'produto-029',
+    nome: "Carregador H'maston Turbo de Parede 50W com Cabo Tipo-C",
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://http2.mlstatic.com/D_NQ_NP_779336-MLA114144431512_082026-F.jpg',
+    imagens: [
+      'https://http2.mlstatic.com/D_NQ_NP_779336-MLA114144431512_082026-F.jpg',
+      'https://images.tcdn.com.br/img/img_prod/968316/kit_carregador_turbo_fonte_usb_usb_c_e_cabo_tipo_c_50w_h_maston_lr28_3_2941_1_0fd06342826e79f6b32d023b76a7ab81.jpeg',
+      'https://img.gopage.bio/page-28702/5661e3dd-8a54-4298-bbe6-8cedbcebb607.webp',
+      'https://www.ygeletronicos.com.br/uploads/images/d98y65yz0nq2ftzlcpjyqwq89u2p/w_1600/IMG_2070.jpeg',
+      'https://static.stoqui.com.br/rs:fit:400:400/plain/product_images/product_images/ca49b4f2-a1b9-43ac-9ba1-b86e8a4f3877/image_studio/1785444999773_3z574.jpg@webp',
+      'https://img.olx.com.br/thumbs700x500/77/772660808162910.webp'
+    ],
+    link: 'https://meli.la/1ez7uYr'
+  },
+  {
+    id: 'produto-030',
+    nome: 'Impressora Fujifilm Instax Mini Link 3 — Branca',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://m.media-amazon.com/images/I/717aOZjQWxL._SS500__QL100_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/717aOZjQWxL._SS500__QL100_.jpg',
+      'https://www.outdoorphoto.co.za/cdn/shop/files/fujifilm-instax-mini-link-3-smartphone-printer-white-9.jpg?v=1755611614&width=1240',
+      'https://images.shopping.inter.co/UVD1C5RrQ4pi-XhBJiqiVKQe6oqW40ewsMXJpUiDjds/q:90/sh:0.9/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS9kMTJiYjc4ODMzMDFmYzFjN2FjZDkxNzQwZWJiYzQyNS5wbmc',
+      'https://profoto.com.mx/cdn/shop/files/ImpresoraPortatilFujifilmInstaxMiniLink3Blanca-9.jpg?v=1730744990&width=540',
+      'https://www.maplin.co.uk/cdn/shop/files/491d97f3f6f8c51bdd2fe6c20d1169a42a48294c_FUJ2247_5LS_0.jpg?v=1726217182&width=1946',
+      'https://www.instaxcanada.ca/wp-content/uploads/2024/08/instax-mini-Link-3_Product-Lifestyle_06.png'
+    ],
+    link: 'https://meli.la/1u5bbDa'
   }
+
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
