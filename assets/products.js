@@ -56,6 +56,18 @@ window.PRODUTOS = [
       'https://http2.mlstatic.com/D_Q_NP_2X_902144-MLA117724809222_102026-V.webp'
     ],
     link: 'https://meli.la/1NypEZF'
+  },
+  {
+    id: 'produto-004',
+    nome: 'Jogo de Panelas Antiaderente 7 Camadas 10 Peças — Preto e Bege',
+    categoria: 'Casa e Cozinha',
+    imagem: 'https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-F.jpg',
+    imagens: [
+      'https://http2.mlstatic.com/D_NQ_NP_846694-MLA120225355865_102026-F.jpg',
+      'https://cdn.awsli.com.br/2500x2500/2240/2240977/produto/353135093/ffe08aad6ccb403c91ed473e0f5bed69-product-images-8839447-47990e33c99c4ac397a77fea-j19u5wvktp.png',
+      'https://vovolucia.com/cdn/shop/files/jogo-de-panelas-8-pecas-teflon-antiaderente-tampas-de-vidro-cozimento-rapido-e-limpeza-facil-conjunto-3panelas-03-vovo-lucia-5631336.png?v=1784394255&width=2000'
+    ],
+    link: 'https://meli.la/1uJei9G'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
