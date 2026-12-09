@@ -132,7 +132,7 @@ window.PRODUTOS = [
   {
     id: 'produto-009',
     nome: 'Lava e Seca Samsung WD11A Ecobubble Branca 11kg',
-    categoria: 'Casa e Cozinha',
+    categoria: 'Tecnologia e Eletrônicos',
     imagem: 'https://dirogkf3gm8b7.cloudfront.net/production/products/480789/images/enhanced-media/15_0_bf219f2a-58a8-4d1e-a1aa-246b85bb4afc',
     imagens: [
       'https://dirogkf3gm8b7.cloudfront.net/production/products/480789/images/enhanced-media/15_0_bf219f2a-58a8-4d1e-a1aa-246b85bb4afc',
@@ -147,7 +147,7 @@ window.PRODUTOS = [
   {
     id: 'produto-010',
     nome: 'Purificador de Água Electrolux PE12G — Cinza',
-    categoria: 'Casa e Cozinha',
+    categoria: 'Tecnologia e Eletrônicos',
     imagem: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/imgi_166_D_Q_NP_619844-MLA99938311049_112025-F-GW6SykuszIMlqloPaZLkTntqy2m7KX.jpeg',
     imagens: [
       'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/imgi_166_D_Q_NP_619844-MLA99938311049_112025-F-GW6SykuszIMlqloPaZLkTntqy2m7KX.jpeg',
