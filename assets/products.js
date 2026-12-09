@@ -83,6 +83,21 @@ window.PRODUTOS = [
       'https://sorvebol.com/wp-content/uploads/sites/59/2026/02/S4d788c0379414b79a5f11cee6b617c96E-800x800.webp'
     ],
     link: 'https://meli.la/1ZGAJsA'
+  },
+  {
+    id: 'produto-006',
+    nome: 'Controle Remoto para Portão Eletrônico TX 3C — PECCININ/Nice',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lkskmvlft2ae30',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lkskmvlft2ae30',
+      'https://down-br.img.susercontent.com/file/f6869892e01bcdbf75b7d29c07113e68',
+      'https://acdn-us.mitiendanube.com/stores/001/365/307/products/edit-org_design_21-05-14-01-f2c0e569f0f837c43e17715114758056-1024-1024.webp',
+      'https://alarmecenter.com/wp-content/uploads/2019/07/controle-remoto-peccinin-preto-nice-tx-3c.webp',
+      'https://cdn.shoppub.io/cdn-cgi/image/w=1000,h=1000,q=80,f=auto/eletronicacastro/media/uploads/produtos/foto/pebpcqoi/captura-de-tela-2023-08-24-112631.jpg',
+      'https://m.media-amazon.com/images/I/61ego1QWVnL._AC_UL960_FMwebp_QL65_.jpg'
+    ],
+    link: 'https://meli.la/2LfV2YH'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
