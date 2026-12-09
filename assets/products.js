@@ -68,6 +68,21 @@ window.PRODUTOS = [
       'https://vovolucia.com/cdn/shop/files/jogo-de-panelas-8-pecas-teflon-antiaderente-tampas-de-vidro-cozimento-rapido-e-limpeza-facil-conjunto-3panelas-03-vovo-lucia-5631336.png?v=1784394255&width=2000'
     ],
     link: 'https://meli.la/1uJei9G'
+  },
+  {
+    id: 'produto-005',
+    nome: 'Lixeira Automática Inteligente 12 Litros — Branca',
+    categoria: 'Casa e Cozinha',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lnkyg7jmq3s94c',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lnkyg7jmq3s94c',
+      'https://ae01.alicdn.com/kf/S53badb8536244814804a14313b552734y.jpg',
+      'https://m.media-amazon.com/images/I/41lqer1JhqL._AC_UL960_FMwebp_QL65_.jpg',
+      'https://m.media-amazon.com/images/I/41zWgvPKcpL._SX342_SY445_QL70_ML2_.jpg',
+      'https://maisoncozinha.com/cdn/shop/files/lixeira_12.png?v=1785797953&width=1600',
+      'https://sorvebol.com/wp-content/uploads/sites/59/2026/02/S4d788c0379414b79a5f11cee6b617c96E-800x800.webp'
+    ],
+    link: 'https://meli.la/1ZGAJsA'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
