@@ -26,6 +26,21 @@ window.PRODUTOS = [
       'https://images.shopping.inter.co/_B-ReHxbGRHU07Du2wDuBoxd_gWCGznC0EAy9ZRRTcs/q:90/sh:0.9/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS8zMWFmNzg3ODc5YzEyMmIwYjM3ZDgxMzE0MTNkOGNiMi5wbmc'
     ],
     link: 'https://meli.la/2WBeXGK'
+  },
+  {
+    id: 'produto-002',
+    nome: 'Escova Elétrica de Limpeza DeckCasa JY-6010 — 137 cm',
+    categoria: 'Casa e Cozinha',
+    imagem: 'https://www.novahomestore.store/cdn/shop/files/droppshipping12_80db8b57-d826-479a-b353-91e1aee65a87.jpg?v=1773125959&width=1200',
+    imagens: [
+      'https://www.novahomestore.store/cdn/shop/files/droppshipping12_80db8b57-d826-479a-b353-91e1aee65a87.jpg?v=1773125959&width=1200',
+      'https://momandonline.store/cdn/shop/files/CA56384E-AF32-4BDB-8DC2-A6700F972D06.jpg?v=1785708015&width=360',
+      'https://media.bio.site/sites/67518b6f-7ff6-4bcc-af2e-ac452f37db21/vkJxuZChep3WND3Jf2PMeH.webp',
+      'https://ik.imagekit.io/dtihnvznbq/img1753802404_3ro2ypHMfw',
+      'https://files.easy-orders.net/1781756080656687393.webp',
+      'https://down-br.img.susercontent.com/file/br-11134103-820mg-mnvhu44oaosia1'
+    ],
+    link: 'https://meli.la/22xXuYV'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
