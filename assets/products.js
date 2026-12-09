@@ -233,6 +233,81 @@ window.PRODUTOS = [
       'https://product-data.raiadrogasil.io/images/19832885.webp'
     ],
     link: 'https://meli.la/1EEZ87X'
+  },
+  {
+    id: 'produto-016',
+    nome: 'Ração Fórmula Natural Fresh Meat Sensitive Cordeiro 2,5kg',
+    categoria: 'Pets',
+    imagem: 'https://promotrem.com/arquivos/img/produtos/mercadolivre/produto-MLB18720059.jpg',
+    imagens: [
+      'https://promotrem.com/arquivos/img/produtos/mercadolivre/produto-MLB18720059.jpg',
+      'https://images.tcdn.com.br/img/img_prod/1420595/180_racao_formula_natural_fresh_meat_sensitive_para_caes_adultos_de_mini_e_pequeno_porte_sabor_cordeiro__171_1_2f060569a46d2ce3657314698f8336d7.png',
+      'https://hiperbarato.com.br/wp-content/uploads/2026/11/formula-natural-fresh-meat-sensitive-caes-adultos-mini-e-pequeno-portes-sabor-cordeiro-2-5kg-f264be-produto-1-1cf6a9.webp',
+      'https://www.totoracoes.com.br/arquivos/PRODUTOS/8811739298627739646/1_M_Rao-Frmula-Natural-Fresh-Meat-Ces-Adultos-Se_62.jpg',
+      'https://cdn.los-animales.org/fotos/420370063_9126144.jpg',
+      'https://admin.casadoprodutor.com.br/media/catalog/product/cache/4462ac9fab3c1e87cc58b835a08265e9/f/o/formula-natural-fresh-meat-sensitive-c-es-adultos-portes-mini-e-pequeno-2-5-kg-casa-do-produtor.jpg'
+    ],
+    link: 'https://meli.la/1f5KNF2'
+  },
+  {
+    id: 'produto-017',
+    nome: 'Tapete Higiênico Descartável Luxena 50x60 cm — 50 Unidades',
+    categoria: 'Pets',
+    imagem: 'https://http2.mlstatic.com/D_NQ_NP_624443-MLA114038492488_072026-O.webp',
+    imagens: [
+      'https://http2.mlstatic.com/D_NQ_NP_624443-MLA114038492488_072026-O.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_609806-MLA115342054839_072026-O.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_616744-MLA115342173193_072026-O.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_702838-MLA114927896544_082026-O.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_776428-MLA115342321765_072026-O.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_955216-MLA114022806412_072026-O.webp'
+    ],
+    link: 'https://meli.la/2gzXfaK'
+  },
+  {
+    id: 'produto-018',
+    nome: 'Kit Saúde Oral Virbac Pasta C.E.T. com Necessaire e Escova — Frango',
+    categoria: 'Pets',
+    imagem: 'https://images.tcdn.com.br/img/img_prod/992079/cet_pasta_dental_virbac_70g_kit_pasta_enzimatica_e_escova_para_caes_e_gatos_1347_1_e481f8e13aa530682caa7153155527dd.jpg',
+    imagens: [
+      'https://images.tcdn.com.br/img/img_prod/992079/cet_pasta_dental_virbac_70g_kit_pasta_enzimatica_e_escova_para_caes_e_gatos_1347_1_e481f8e13aa530682caa7153155527dd.jpg',
+      'https://http2.mlstatic.com/D_NQ_NP_992061-MLA115596516582_092026-F.jpg',
+      'https://http2.mlstatic.com/D_NQ_NP_2X_953171-MLU72753306130_112023-F.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_844817-MLU71188641826_082023-O.webp',
+      'https://www.melhoresdicas.com.br/_next/image?url=https%3A%2F%2Fimage.melhoresdicas.com.br%2Fgaleria%2Fs3fs-public%2Fstyles%2Fadsense_1080x1080_fit%2Fpublic%2F2026-11%2Fvirbac-cet-kit-saude-oral-pasta-escova-necessaire-170151.jpg.webp%3Fitok%3DlOm2LHWO&w=3840&q=75',
+      'https://http2.mlstatic.com/D_NQ_NP_2X_984184-MLU72582888326_112023-F.webp'
+    ],
+    link: 'https://meli.la/18CHskR'
+  },
+  {
+    id: 'produto-019',
+    nome: 'Máquina de Tosa Pet Kemei 1991 Bivolt — Preta',
+    categoria: 'Pets',
+    imagem: 'https://down-th.img.susercontent.com/file/38c224cdb6dd4b749a2c66a643e4cb5c@resize_w1920_nl.webp',
+    imagens: [
+      'https://down-th.img.susercontent.com/file/38c224cdb6dd4b749a2c66a643e4cb5c@resize_w1920_nl.webp',
+      'https://down-ph.img.susercontent.com/file/sg-11134201-23010-06el4lna71lv82',
+      'https://images.shopping.inter.co/-wILvRgkO8s3xsYMvORBaqflyW9nu_4rDrbPFtv4kGc/q:90/sh:0.9/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS8wNzViMTE1Yjk5ZDQxZWRhMjQ4MGZmZGIyOWI3ZTkwZC5wbmc',
+      'https://down-ph.img.susercontent.com/file/cn-11134207-7r98o-luu0j5mlkkke29',
+      'https://down-br.img.susercontent.com/file/61e80cf85bd8207c197bbc221dc683c4',
+      'https://http2.mlstatic.com/D_NQ_NP_914171-MLU72248691863_102023-O.webp'
+    ],
+    link: 'https://meli.la/2CnRGDU'
+  },
+  {
+    id: 'produto-020',
+    nome: 'Coleira Antiparasitária MSD Scalibor 48cm',
+    categoria: 'Pets',
+    imagem: 'https://m.media-amazon.com/images/I/810gf4YGpjL._SL1000_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/810gf4YGpjL._SL1000_.jpg',
+      'https://www.drogariaminasbrasil.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/image/97386c39c/coleira-antiparasitaria-scalibor-48cm-caes-pequeno-e-medio-porte-19g-msd.jpg',
+      'https://imgs.casasbahia.com.br/1565005334/1xg.jpg',
+      'https://admin.casadoprodutor.com.br/media/catalog/product/cache/4462ac9fab3c1e87cc58b835a08265e9/c/o/coleira-antiparasitaria-scalibor-casa-do-produtor--.jpg',
+      'https://cdn.awsli.com.br/2485/2485118/arquivos/coleira_scalibor_funciona.png',
+      'https://cobasi.vteximg.com.br/arquivos/ids/1078046-368-368/Scalibor-Caes-Pequenos-e-Medios-48-cm-Afiveladno_9.webp?v=638871440590670000'
+    ],
+    link: 'https://meli.la/2Zba3PD'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
