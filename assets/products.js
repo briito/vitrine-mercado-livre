@@ -441,7 +441,7 @@ window.PRODUTOS = [
       'https://img.gopage.bio/page-28702/5661e3dd-8a54-4298-bbe6-8cedbcebb607.webp',
       'https://www.ygeletronicos.com.br/uploads/images/d98y65yz0nq2ftzlcpjyqwq89u2p/w_1600/IMG_2070.jpeg',
       'https://static.stoqui.com.br/rs:fit:400:400/plain/product_images/product_images/ca49b4f2-a1b9-43ac-9ba1-b86e8a4f3877/image_studio/1785444999773_3z574.jpg@webp',
-      'https://img.olx.com.br/thumbs700x500/77/772660808162910.webp'
+      'https://pedidook.s3-sa-east-1.amazonaws.com/372434/produto/foto_48503348.jpg?nocache=202603171528095932'
     ],
     link: 'https://meli.la/1ez7uYr'
   },
