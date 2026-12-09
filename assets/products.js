@@ -308,6 +308,81 @@ window.PRODUTOS = [
       'https://cobasi.vteximg.com.br/arquivos/ids/1078046-368-368/Scalibor-Caes-Pequenos-e-Medios-48-cm-Afiveladno_9.webp?v=638871440590670000'
     ],
     link: 'https://meli.la/2Zba3PD'
+  },
+  {
+    id: 'produto-021',
+    nome: 'Parafusadeira Furadeira de Impacto 21V TB-21PZW The Black Tools',
+    categoria: 'Ferramentas',
+    imagem: 'https://acdn-us.mitiendanube.com/stores/007/351/825/products/2ef1c293fe454b08921e67f167b9d8fc2fproduct2fimages2f100348772f9cef136b76fa41adb1488c34e264a300-b6f772907bfd731e3617751405692131-1024-1024.webp',
+    imagens: [
+      'https://acdn-us.mitiendanube.com/stores/007/351/825/products/2ef1c293fe454b08921e67f167b9d8fc2fproduct2fimages2f100348772f9cef136b76fa41adb1488c34e264a300-b6f772907bfd731e3617751405692131-1024-1024.webp',
+      'https://www.precosdodia.com.br/_next/image?url=https%3A%2F%2Fhttp2.mlstatic.com%2FD_Q_NP_2X_856274-MLB89123639666_082025-AB.webp&w=828&q=100',
+      'https://http2.mlstatic.com/D_NQ_NP_747584-MLA99551683166_122025-O.webp',
+      'http://http2.mlstatic.com/D_NQ_NP_2X_906485-MLA100764062314_122025-F.webp',
+      'https://assets.pechinchou.com.br/media/img/products/D_NQ_NP_2X_750532-MLA95248125361_102025-F.jpg',
+      'https://http2.mlstatic.com/D_Q_NP_2X_660718-MLA99503122958_112025-V.jpeg'
+    ],
+    link: 'https://meli.la/2Qxjc5Y'
+  },
+  {
+    id: 'produto-022',
+    nome: 'Lavadora de Alta Pressão Kärcher Compacta 1500 PSI 1400W',
+    categoria: 'Ferramentas',
+    imagem: 'https://cdn.leroymerlin.com.br/products/lavadora_de_alta_pressao_karcher_compacta_1500psi_1400w_lavad_1571511807_1ce0_original.jpg',
+    imagens: [
+      'https://cdn.leroymerlin.com.br/products/lavadora_de_alta_pressao_karcher_compacta_1500psi_1400w_lavad_1571511807_1ce0_original.jpg',
+      'https://t.ctcdn.com.br/PWbrnVtaPU0TAnUdnWoH1jzbjB0=/600x600/smart/i1113367.jpeg',
+      'https://images.shopping.inter.co/duizUiYldAqmQZJhIrVpGZp22hHj2jgB6ibXDRLZIgc/q:90/sh:0.9/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS85N2RiZWM0NmJjNWNlYjc1NGY4ZDJjNjEyODA0NjEzMS5wbmc',
+      'https://achadoemconta.com.br/webp-proxy.php?url=https%3A%2F%2Fcentral.achadoemconta.com.br%2Fimgblur%2Fprocess%3Furl%3Dhttps%253A%252F%252Fhttp2.mlstatic.com%252FD_Q_NP_2X_746691-MLA118789821329_102026-V.webp%26size%3D800%26blur%3D4',
+      'https://http2.mlstatic.com/D_NQ_NP_841236-MLA99507956112_112025-F.jpg',
+      'https://static1.efacil.com.br/wcsstore//AuroraStorefrontAssetStore/PDP/karcher/2222648-q2.jpg'
+    ],
+    link: 'https://meli.la/1VCXw2i'
+  },
+  {
+    id: 'produto-023',
+    nome: 'Bolsa Maleta de Ferramentas Grande 18 Polegadas — 16 Bolsos Travunker',
+    categoria: 'Ferramentas',
+    imagem: 'https://promosdasheilaonline.com.br/api/miniatura?img=https://http2.mlstatic.com/D_Q_NP_2X_703234-MLA108088081754_032026-V.webp',
+    imagens: [
+      'https://promosdasheilaonline.com.br/api/miniatura?img=https://http2.mlstatic.com/D_Q_NP_2X_703234-MLA108088081754_032026-V.webp',
+      'https://achadinhospromax.shop/_next/image?url=https%3A%2F%2Fhttp2.mlstatic.com%2FD_NQ_NP_2X_740120-MLA108088530468_032026-F.webp&w=3840&q=75',
+      'https://http2.mlstatic.com/D_Q_NP_2X_890595-MLA110755882900_052026-E.webp',
+      'https://pub-34ab9c6be47f4f4586f0d4338b20ad03.r2.dev/assets/img/MLB53999249_2-400.webp',
+      'https://comproubarato.com/img/4776-g.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_700324-MLA92289624376_092025-F.jpg'
+    ],
+    link: 'https://meli.la/2sLCoW8'
+  },
+  {
+    id: 'produto-024',
+    nome: 'Serra Mármore Makita 4100NH3ZX2 110mm 1300W — 2 Discos',
+    categoria: 'Ferramentas',
+    imagem: 'https://cdn.leroymerlin.com.br/products/serra_marmore_1300w__2_discos_127v_makita_4100nh3zx2_127v_4_1566946109_6383_original.jpg',
+    imagens: [
+      'https://cdn.leroymerlin.com.br/products/serra_marmore_1300w__2_discos_127v_makita_4100nh3zx2_127v_4_1566946109_6383_original.jpg',
+      'https://maksantos.com.br/wp-content/uploads/2026/03/15514187732-serra-marmore-1300w-c-2-discos-220v-makita-4100nh3zx2-220v-foto-6-maksantos.jpg',
+      'https://http2.mlstatic.com/D_NQ_NP_2X_707426-MLU72340464209_102023-O.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_725699-MLA118439485240_102026-F.jpg',
+      'https://coferatacadista.agilecdn.com.br/52033_1.jpg?v=430-2970822542',
+      'https://product-hub-prd.madeiramadeira.com.br/206153605/images/1536ab30-3928-4428-83b3-2e0e2f2d4fc165648556standardresolution.jpg'
+    ],
+    link: 'https://meli.la/2NiB5Fc'
+  },
+  {
+    id: 'produto-025',
+    nome: 'Motosserra a Gasolina Toyama TCS58H 18 pol — Branca',
+    categoria: 'Ferramentas',
+    imagem: 'https://catalog.livelo.com.br/WBC%2FPRD3748384%2FSKU4628465%2FLARGE%2F364205205%2FMotosserra--Gasolina-Toyama-Tcs58h-55cc-32hp--leo-Stihl.jpg',
+    imagens: [
+      'https://catalog.livelo.com.br/WBC%2FPRD3748384%2FSKU4628465%2FLARGE%2F364205205%2FMotosserra--Gasolina-Toyama-Tcs58h-55cc-32hp--leo-Stihl.jpg',
+      'https://cdn.awsli.com.br/1928/1928713/produto/112744528/motosserra-a-gasolina-profissional-toyama-a-qysl2m61mp.jpg',
+      'https://img.lojadomecanico.com.br/IMAGENS/33/738/152981/1763390264013.JPG',
+      'https://img.lojadomecanico.com.br/IMAGENS/33/738/152981/1763390264375.JPG',
+      'https://cdn.awsli.com.br/1928/1928713/produto/112744528/motosserra-a-gasolina-profissional-toyama-c-zb810gq9uy.jpg',
+      'https://images.shopping.inter.co/LpPjqLWXKA-hDGaKROpeA_q97_xh7lYssCUiHOLtCps/q:90/sh:0.5/dpr:2/format:webp/YXNzZXRzOi8vZWNvbW1lcmNlL2ltYWdlcy9wbGF0Zm9ybS81NjQ0MTUzNjg1MGY1Zjk5NTBjNzY3YjhjZGJlMGE2NC5wbmc'
+    ],
+    link: 'https://meli.la/21sYQmb'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
