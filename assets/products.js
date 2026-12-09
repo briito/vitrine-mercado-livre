@@ -158,6 +158,81 @@ window.PRODUTOS = [
       'https://cdn.leroymerlin.com.br/products/purificador_de_agua_natural_gelada_pe12g_bivolt_electrolux_91710444_d34e_600x600.jpg'
     ],
     link: 'https://meli.la/12S8YAT'
+  },
+  {
+    id: 'produto-011',
+    nome: 'Lizze Extreme 480 Chapinha Profissional',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://http2.mlstatic.com/D_NQ_NP_2X_803908-MLA99501137254_112025-F.webp',
+    imagens: [
+      'https://http2.mlstatic.com/D_NQ_NP_2X_803908-MLA99501137254_112025-F.webp',
+      'https://baixoubonito.com.br/cdn/2026-02/TUxCODczNjY5Mw==.webp',
+      'https://pub-34ab9c6be47f4f4586f0d4338b20ad03.r2.dev/assets/img/MLB14714601_oficial_600009c6.jpg',
+      'https://http2.mlstatic.com/D_NQ_NP_971824-MLB80762045734_112024-O.webp',
+      'https://lh3.googleusercontent.com/d/1H1i3oo66XPoKaCE2WYxl2Ua5rL1tHWFf=w1200',
+      'https://lh3.googleusercontent.com/d/1PXYjOVHuhNysc460hXhK5ngJLxzb1mf4=w1200'
+    ],
+    link: 'https://meli.la/2xjSEeC'
+  },
+  {
+    id: 'produto-012',
+    nome: 'Elseve Óleo Extraordinário Nutrição Anti-Frizz 100ml',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://m.media-amazon.com/images/I/61bsBAPQB7L._AC_UF1000,1000_QL80_FMwebp_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/61bsBAPQB7L._AC_UF1000,1000_QL80_FMwebp_.jpg',
+      'https://assets.pechinchou.com.br/media/img/products/social/external-image_HbrkJTK.jpg',
+      'https://m.media-amazon.com/images/I/61OBwSlK+LL._AC_SX679_.jpg',
+      'https://http2.mlstatic.com/D_Q_NP_2X_776682-MLA79787212071_102024-V.webp',
+      'https://grihvy7kbcoq.compat.objectstorage.sa-saopaulo-1.oraclecloud.com/bembarato/images/bembarato.org-671be3600aa85.webp',
+      'https://assets.cupoland.com.br/public/offers/2132/conversions/01J7P9EB5WQ8M275RJ7AGCBR50-400-400.jpeg'
+    ],
+    link: 'https://meli.la/2wDF1Lj'
+  },
+  {
+    id: 'produto-013',
+    nome: 'Secador de Cabelo Profissional Lizze Extreme',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://precosnoparaguai.s3.amazonaws.com/product_images/3196c5df-2146-4ba8-9ffb-fd4cbe057029.jpg%3Foptimize%3Dmedium%26bg-color%3D255%2C255%2C255%26fit%3Dbounds%26height%3D616%26width%3D616%26canvas%3D616%3A616',
+    imagens: [
+      'https://precosnoparaguai.s3.amazonaws.com/product_images/3196c5df-2146-4ba8-9ffb-fd4cbe057029.jpg%3Foptimize%3Dmedium%26bg-color%3D255%2C255%2C255%26fit%3Dbounds%26height%3D616%26width%3D616%26canvas%3D616%3A616',
+      'https://studiolulisos.com/cdn/shop/files/LizzeExtreme_1875wtts_3.jpg?v=1740272367&width=3840',
+      'https://cdn.shopify.com/s/files/1/0777/2153/4761/products/p-3.png?v=1688031338',
+      'https://proeventexaspro.com/cdn/shop/files/17f68b_8c7f9dea7acb41eb91e1a0d5e254fd47_mv2.jpg?v=1786559488&width=3840',
+      'https://armazemdoscosmeticos.agilecdn.com.br/6839_1.jpg?v=461-1783294682',
+      'https://cdn.shopify.com/s/files/1/0086/1106/9999/files/Lizze-Extreme-Hairdyer-2.webp?v=1693597095'
+    ],
+    link: 'https://meli.la/1uaDgFr'
+  },
+  {
+    id: 'produto-014',
+    nome: 'Cetaphil Creme Hidratante Corporal para Pele Seca e Sensível 453g',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://diadebeaute.com/wp-content/uploads/2018/06/sos-pele-seca-creme-hidratante-cetaphil.png',
+    imagens: [
+      'https://diadebeaute.com/wp-content/uploads/2018/06/sos-pele-seca-creme-hidratante-cetaphil.png',
+      'https://media.bio.site/sites/b63f285b-d226-4352-a998-bd72f430b888/N7bcaBzPHaVwt3PeEVaWem.webp',
+      'https://http2.mlstatic.com/D_Q_NP_2X_662524-MLM76426180348_052024-E-crema-hidratante-corporal-cetaphil-en-pote-453g-piel-seca.webp',
+      'https://lapeau.com.co/cdn/shop/files/Cetaphil-Crema-Hidratante-Pote-x-453-g.webp?v=1753833616&width=800',
+      'https://io.convertiez.com.br/m/morifarma/shop/products/images/280374/large/cetaphil-creme-hidratante-453-gramas_6320.png',
+      'https://images.milledcdn.com/2024-05-18/93iqYmLyfa7Pi44d/fUFl1kP0qf_i.jpeg'
+    ],
+    link: 'https://meli.la/2tMjFR5'
+  },
+  {
+    id: 'produto-015',
+    nome: 'Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://asterfarma.com.br/BACKOFFICE/Uploads/Produto/Normal/7908615087610.png',
+    imagens: [
+      'https://asterfarma.com.br/BACKOFFICE/Uploads/Produto/Normal/7908615087610.png',
+      'http://d3lj4yiwot58ix.cloudfront.net/Custom/Content/Products/12/98/12983_shampoo-vichy-dercos-anticaspa-ds-cabelos-secos-com-300g-p7574_z1_638641808931443868.webp',
+      'https://http2.mlstatic.com/D_Q_NP_2X_972714-MLA99936534075_112025-V.webp',
+      'https://qualidoc-plataforma.s3.us-east-2.amazonaws.com/attachments/6a35e3f6-8a6a-4947-bc91-450ab71ab51c.jpeg',
+      'https://product-data.raiadrogasil.io/images/5602061.webp',
+      'https://product-data.raiadrogasil.io/images/19832885.webp'
+    ],
+    link: 'https://meli.la/1EEZ87X'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
