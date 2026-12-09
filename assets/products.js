@@ -41,6 +41,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134103-820mg-mnvhu44oaosia1'
     ],
     link: 'https://meli.la/22xXuYV'
+  },
+  {
+    id: 'produto-003',
+    nome: 'Kit 3 Cestos Organizadores de Bambu com Forro — Nany Pink',
+    categoria: 'Casa e Cozinha',
+    imagem: 'https://http2.mlstatic.com/D_Q_NP_2X_908784-MLB86468837144_062025-E-jogo-de-03-cestos-organizadores-de-bambu-claro.webp',
+    imagens: [
+      'https://http2.mlstatic.com/D_Q_NP_2X_908784-MLB86468837144_062025-E-jogo-de-03-cestos-organizadores-de-bambu-claro.webp',
+      'https://http2.mlstatic.com/D_Q_NP_2X_956626-MLA109885658203_032026-V.jpeg',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdxe-mch3vw9dmx4w5e',
+      'https://http2.mlstatic.com/D_Q_NP_2X_673871-MLA111421277292_052026-B.jpeg',
+      'https://http2.mlstatic.com/D_Q_NP_2X_921024-MLA112567849351_062026-V.webp',
+      'https://http2.mlstatic.com/D_Q_NP_2X_902144-MLA117724809222_102026-V.webp'
+    ],
+    link: 'https://meli.la/1NypEZF'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
